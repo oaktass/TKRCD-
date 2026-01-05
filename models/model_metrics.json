@@ -1,0 +1,232 @@
+{
+  "model_name": "KNN",
+  "optimal_threshold": 0.07332023313348703,
+  "cv_auc": 0.6367264635576738,
+  "test_metrics": {
+    "AUC": 0.7007688492063492,
+    "Brier": 0.10888873446163062,
+    "Accuracy": 0.53125,
+    "Sensitivity": 0.7916666666666666,
+    "Specificity": 0.49404761904761907,
+    "PPV": 0.18269230769230768,
+    "NPV": 0.9431818181818182,
+    "F1": 0.296875,
+    "Youden": 0.2857142857142856
+  },
+  "all_models": {
+    "Logistic Regression": {
+      "optimal_threshold": 0.3780596893266423,
+      "cv_auc": 0.6740568348848603,
+      "cv_std": 0.04077917128753424,
+      "test_metrics": {
+        "AUC": 0.611359126984127,
+        "Brier": 0.24448513582509354,
+        "Accuracy": 0.3072916666666667,
+        "Sensitivity": 0.8333333333333334,
+        "Specificity": 0.23214285714285715,
+        "PPV": 0.1342281879194631,
+        "NPV": 0.9069767441860465,
+        "F1": 0.23121387283236994,
+        "Youden": 0.06547619047619047
+      }
+    },
+    "Random Forest": {
+      "optimal_threshold": 0.40399136515242423,
+      "cv_auc": 0.6987665731296305,
+      "cv_std": 0.0636906957550802,
+      "test_metrics": {
+        "AUC": 0.6614583333333334,
+        "Brier": 0.15278846367142732,
+        "Accuracy": 0.7083333333333334,
+        "Sensitivity": 0.4583333333333333,
+        "Specificity": 0.7440476190476191,
+        "PPV": 0.2037037037037037,
+        "NPV": 0.9057971014492754,
+        "F1": 0.28205128205128205,
+        "Youden": 0.20238095238095233
+      }
+    },
+    "Gradient Boosting": {
+      "optimal_threshold": 0.10422631659443563,
+      "cv_auc": 0.6880955562484226,
+      "cv_std": 0.05469068297318153,
+      "test_metrics": {
+        "AUC": 0.6520337301587301,
+        "Brier": 0.11913972245429627,
+        "Accuracy": 0.5729166666666666,
+        "Sensitivity": 0.7083333333333334,
+        "Specificity": 0.5535714285714286,
+        "PPV": 0.18478260869565216,
+        "NPV": 0.93,
+        "F1": 0.29310344827586204,
+        "Youden": 0.26190476190476186
+      }
+    },
+    "Decision Tree": {
+      "optimal_threshold": 0.7035040431266847,
+      "cv_auc": 0.6155139711668374,
+      "cv_std": 0.07083474848795078,
+      "test_metrics": {
+        "AUC": 0.5290178571428571,
+        "Brier": 0.29335382205389854,
+        "Accuracy": 0.6979166666666666,
+        "Sensitivity": 0.25,
+        "Specificity": 0.7619047619047619,
+        "PPV": 0.13043478260869565,
+        "NPV": 0.8767123287671232,
+        "F1": 0.17142857142857143,
+        "Youden": 0.011904761904761862
+      }
+    },
+    "LDA": {
+      "optimal_threshold": 0.08345970465222685,
+      "cv_auc": 0.6557402788294509,
+      "cv_std": 0.05175266962364353,
+      "test_metrics": {
+        "AUC": 0.6460813492063492,
+        "Brier": 0.11410869183705734,
+        "Accuracy": 0.4947916666666667,
+        "Sensitivity": 0.6666666666666666,
+        "Specificity": 0.47023809523809523,
+        "PPV": 0.1523809523809524,
+        "NPV": 0.9080459770114943,
+        "F1": 0.24806201550387597,
+        "Youden": 0.13690476190476186
+      }
+    },
+    "SVM": {
+      "optimal_threshold": 0.08990788786031459,
+      "cv_auc": 0.6775076833994033,
+      "cv_std": 0.04402272595469498,
+      "test_metrics": {
+        "AUC": 0.6423611111111112,
+        "Brier": 0.10579431842279707,
+        "Accuracy": 0.4166666666666667,
+        "Sensitivity": 0.7916666666666666,
+        "Specificity": 0.3630952380952381,
+        "PPV": 0.15079365079365079,
+        "NPV": 0.9242424242424242,
+        "F1": 0.25333333333333335,
+        "Youden": 0.15476190476190466
+      }
+    },
+    "KNN": {
+      "optimal_threshold": 0.07332023313348703,
+      "cv_auc": 0.6367264635576738,
+      "cv_std": 0.03283087393107638,
+      "test_metrics": {
+        "AUC": 0.7007688492063492,
+        "Brier": 0.10888873446163062,
+        "Accuracy": 0.53125,
+        "Sensitivity": 0.7916666666666666,
+        "Specificity": 0.49404761904761907,
+        "PPV": 0.18269230769230768,
+        "NPV": 0.9431818181818182,
+        "F1": 0.296875,
+        "Youden": 0.2857142857142856
+      }
+    },
+    "XGBoost": {
+      "optimal_threshold": 0.4916374981403351,
+      "cv_auc": 0.6774701943491752,
+      "cv_std": 0.059008653070742545,
+      "test_metrics": {
+        "AUC": 0.6359126984126984,
+        "Brier": 0.22410869598388672,
+        "Accuracy": 0.5989583333333334,
+        "Sensitivity": 0.5416666666666666,
+        "Specificity": 0.6071428571428571,
+        "PPV": 0.16455696202531644,
+        "NPV": 0.9026548672566371,
+        "F1": 0.2524271844660194,
+        "Youden": 0.14880952380952372
+      }
+    }
+  },
+  "feature_names": [
+    "AGE",
+    "BMI",
+    "SEX",
+    "BLEEDING",
+    "CONSTIPATION",
+    "PAIN",
+    "ANEMIA",
+    "SCREEN",
+    "INCIDENTAL",
+    "FAMILYHIST",
+    "FAP",
+    "SYNCRON",
+    "T",
+    "N",
+    "M",
+    "TNM",
+    "LIVERMET",
+    "PERITONMET",
+    "LUNGMET",
+    "NOTLIVMET",
+    "INCISION",
+    "COMORBIDITY",
+    "HT",
+    "DM",
+    "CAD",
+    "COPD",
+    "CVO",
+    "MALIGN",
+    "CRF",
+    "CHF",
+    "OTHERCM",
+    "SMOKING",
+    "ASA",
+    "NEOADJUVAN",
+    "URGENCY",
+    "OPENLAPROB",
+    "LOC2",
+    "OP2"
+  ],
+  "continuous_cols": [
+    "AGE",
+    "BMI"
+  ],
+  "categorical_cols": [
+    "SEX",
+    "BLEEDING",
+    "CONSTIPATION",
+    "PAIN",
+    "ANEMIA",
+    "SCREEN",
+    "INCIDENTAL",
+    "FAMILYHIST",
+    "FAP",
+    "SYNCRON",
+    "T",
+    "N",
+    "M",
+    "TNM",
+    "LIVERMET",
+    "PERITONMET",
+    "LUNGMET",
+    "NOTLIVMET",
+    "INCISION",
+    "COMORBIDITY",
+    "HT",
+    "DM",
+    "CAD",
+    "COPD",
+    "CVO",
+    "MALIGN",
+    "CRF",
+    "CHF",
+    "OTHERCM",
+    "SMOKING",
+    "ASA",
+    "NEOADJUVAN",
+    "URGENCY",
+    "OPENLAPROB",
+    "LOC2",
+    "OP2"
+  ],
+  "n_train": 893,
+  "n_val": 192,
+  "n_test": 192,
+  "positive_rate_test": 0.125
+}
